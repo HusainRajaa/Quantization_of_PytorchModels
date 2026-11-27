@@ -2,17 +2,11 @@
 venv/
 venv_tf213/
 
-# Large data directories
+# Large data directories & unpushable files (>100 MB GitHub limit)
 archive/
 data/
 .data/
-
-# Model files
-
-*.onnx
-
-# Saved model directories
-*_saved_mode
+large file/
 
 # System files
 .DS_Store
